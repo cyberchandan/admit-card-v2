@@ -175,6 +175,12 @@ body {
     height: 75px;
 }
 
+.candidate-photo-img {
+    max-width: 100%;
+    max-height: 75px;
+    object-fit: contain;
+}
+
 .photo-sub-text {
     font-size: 8.5px;
     font-weight: bold;
@@ -183,12 +189,20 @@ body {
 }
 
 .signature-box {
-    height: 28px;
+    min-height: 40px;
+    max-height: 55px;
+    width: 100%;
 }
 
 .signature-svg {
     width: 85px;
     height: 22px;
+}
+
+.candidate-signature-img {
+    max-width: 100%;
+    max-height: 45px;
+    object-fit: contain;
 }
 
 .photo-placeholder-text {
